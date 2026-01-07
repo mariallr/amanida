@@ -1,0 +1,20 @@
+# Suppress R CMD check NOTEs about global variables used in dplyr NSE
+utils::globalVariables(c(
+  "id",
+  "id_mod",
+  "pval",
+  "fc",
+  "trend",
+  "votes",
+  "N_total",
+  "reference",
+  "cid",
+  "articles",
+  "lpval",
+  "lfc",
+  "sig",
+  "label",
+  "reports",
+  "trend_l",
+  "vc"
+))
